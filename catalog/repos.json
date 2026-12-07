@@ -812,6 +812,26 @@
       "readme_checked": true
     },
     {
+      "repo": "duncan-m/auto-story-map",
+      "stage": "planning",
+      "kind": "开发工具",
+      "use": "仓库内的用户故事地图，按发布切片与依赖排期，并追溯 PR 与测试",
+      "limits": "需 Node.js 20+ 和 React 宿主应用；单人维护的早期项目，关注成熟度",
+      "url": "https://github.com/duncan-m/auto-story-map",
+      "stars": 2,
+      "pushed_at": "2026-12-07T15:08:18Z",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "upstream_description": "A real-time embeddable user story map that your AI agents can update as they build out features. ",
+      "homepage": "https://autostorymap.com",
+      "metadata_source": "https://api.github.com/repos/duncan-m/auto-story-map",
+      "checked_on": "2026-12-07",
+      "previous_name": null,
+      "readme_url": "https://raw.githubusercontent.com/duncan-m/auto-story-map/main/README.md",
+      "readme_checked": true
+    },
+    {
       "repo": "docusealco/docuseal",
       "stage": "review",
       "kind": "可运行软件",

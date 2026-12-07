@@ -1,6 +1,6 @@
 # 产品经理工作流 GitHub 合集
 
-按产品经理从发现到复盘的工作流，收录 **60 个公开 GitHub 项目**：Agent Skills、可运行软件、组件/SDK、评审方法与资源索引。核验日期：**2026-12-07**。
+按产品经理从发现到复盘的工作流，收录 **61 个公开 GitHub 项目**：Agent Skills、可运行软件、组件/SDK、评审方法与资源索引。核验日期：**2026-12-07**。
 
 **公开维护、持续更新热门工具。** [每周自动刷新仓库数据](.github/workflows/refresh-catalog.yml)，人工筛选新增项目与工作流分类；欢迎提交 Issue 补充工具或纠正信息。
 
@@ -26,7 +26,7 @@
 | [04 PRD、需求规范与流程](#stage-spec) | 让需求、状态和验收条件可追溯。 | 6 |
 | [05 UI/UX、原型与设计交付](#stage-design) | 从草图和语义规范到组件与工作界面。 | 10 |
 | [06 公司评审、RFC 与风险](#stage-review) | 立项、需求、设计、技术、安全和正式决定。 | 9 |
-| [07 优先级、路线图与排期](#stage-planning) | 将已确认范围组织为任务和交付计划。 | 3 |
+| [07 优先级、路线图与排期](#stage-planning) | 将已确认范围组织为任务和交付计划。 | 4 |
 | [08 开发协作与接口](#stage-delivery) | 按契约实现并检验真实交付。 | 3 |
 | [09 测试、可访问性与验收](#stage-qa) | 检查用户成功、失败与恢复路径。 | 3 |
 | [10 实验与验证](#stage-experiment) | 用适当设计判断假设与效果。 | 1 |
@@ -131,6 +131,7 @@
 | [makeplane/plane](https://github.com/makeplane/plane) | 可运行软件 | 63,838 | 2026-12-03 | 需求、任务、迭代与路线图协作。区分产品发现与项目进度；核对付费版边界。 |
 | [opf/openproject](https://github.com/opf/openproject) | 可运行软件 | 18,049 | 2026-12-07 | 项目计划、协作与组织级交付。较重，先核对流程与部署成本。 |
 | [taigaio/taiga-docker](https://github.com/taigaio/taiga-docker) | 可运行软件 | 2,180 | 2025-10-13 | 敏捷任务、看板与迭代。明确看板状态及完成定义，避免流程装饰。 |
+| [duncan-m/auto-story-map](https://github.com/duncan-m/auto-story-map) | 开发工具 | 2 | 2026-12-07 | 仓库内的用户故事地图，按发布切片与依赖排期，并追溯 PR 与测试。需 Node.js 20+ 和 React 宿主应用；单人维护的早期项目，关注成熟度。 |
 
 <a id="stage-delivery"></a>
 ## 08 开发协作与接口
